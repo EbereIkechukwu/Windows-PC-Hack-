@@ -1,0 +1,60 @@
+# Windows PC Hack Using Social Engineering Toolkit (SEToolkit) — For Educational Purposes
+
+Over the past few days, I set up a safe lab environment to deepen my understanding of web security and social engineering attacks.
+
+Using Kali Linux on VMware, I created a payload with SEToolkit and delivered it to my secondary PC. Once executed, it granted me remote access—simulating how attackers might exploit vulnerabilities in real-world scenarios.
+
+🌐 I browsed from the third-party system, analyzed raw HTML and JavaScript, and observed session behaviors.
+
+I explored the Windows file system, viewing directories, checking files, pictures, and even deleting a test file to understand post-access behavior.
+
+🎯 This hands-on experience helped me better understand the importance of system hardening, user awareness, and proactive defense.
+
+As someone transitioning into cybersecurity, these lab simulations are invaluable in building both skill and confidence.
+
+---
+
+## 🔹 Screenshots
+
+Below are screenshots of my setup and findings. Replace the URLs with the actual image links (e.g., hosted on GitHub, Imgur, or another platform):
+
+1. **Payload Execution**  
+   ![Payload Execution](https://link-to-your-screenshot1.png)
+
+2. **File System Exploration**  
+   ![File System Exploration](https://link-to-your-screenshot2.png)
+
+3. **Deleted Test File**  
+   ![Deleted Test File](https://link-to-your-screenshot3.png)
+
+---
+
+## 🔹 Tools & Techniques Used
+
+- **Kali Linux**: Used as the attacker machine to run SEToolkit and simulate attacks.
+- **VMware**: Virtualization software for creating isolated lab environments.
+- **Social Engineering Toolkit (SEToolkit)**: Tool for automating social engineering attacks and payload creation.
+- **Windows 10 (Secondary PC)**: The target system for testing payloads and observing behavior.
+- **Web Browsing & HTML/JS Analysis**: Observed session behaviors and learned about post-exploitation activities.
+
+---
+
+## 🔹 Key Learnings
+
+- Gained practical experience in creating and delivering payloads.
+- Understood the importance of system monitoring and user awareness.
+- Learned about the potential risks associated with social engineering attacks.
+- Emphasized the need for regular system updates and security patches.
+
+---
+
+## 🔹 Disclaimer
+
+This project was conducted in a controlled, ethical, and legal environment for educational purposes only. All activities were performed within a virtual lab setup, and no unauthorized access was attempted on any system.
+
+---
+
+## 🔹 Original LinkedIn Post
+
+For more details, view the original LinkedIn post here:  
+[Windows PC Hack Using SEToolkit — For Educational Purposes](https://www.linkedin.com/posts/ebere-ikechukwu_cybersecurity-setoolkit-ethicalhacking-activity-7327040358226264064-yIZZ)
